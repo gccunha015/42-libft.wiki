@@ -1,20 +1,20 @@
 # Libc
 This part is about some standard Libc functions.
 
-| ctype.h | string.h | strings.h |
-| :-----: | :------: | :-------: |
-| [ft_isalpha] | [ft_strlen] | [ft_bzero] |
-| [ft_isdigit] | [ft_memset] ||
-| [ft_isalnum] | [ft_memcpy] ||
-| [ft_isascii] | [ft_memmove] ||
-| [ft_isprint] | [ft_strlcpy] ||
-| [ft_toupper] | [ft_strlcat] ||
-| [ft_tolower] | [ft_strchr] ||
-|| [ft_strrchr] ||
-|| [ft_strncmp] ||
-|| [ft_memchr] ||
-|| [ft_memcmp] ||
-|| [ft_strnstr] ||
+| ctype.h | string.h | strings.h | stdlib.h |
+| :-----: | :------: | :-------: | :------: |
+| [ft_isalpha] | [ft_strlen] | [ft_bzero] | [ft_atoi] |
+| [ft_isdigit] | [ft_memset] |||
+| [ft_isalnum] | [ft_memcpy] |||
+| [ft_isascii] | [ft_memmove] |||
+| [ft_isprint] | [ft_strlcpy] |||
+| [ft_toupper] | [ft_strlcat] |||
+| [ft_tolower] | [ft_strchr] |||
+|| [ft_strrchr] |||
+|| [ft_strncmp] |||
+|| [ft_memchr] |||
+|| [ft_memcmp] |||
+|| [ft_strnstr] |||
 
 [ft_isalpha]: https://github.com/gccunha015/42-libft/wiki/ft_isalpha
 [ft_isdigit]: https://github.com/gccunha015/42-libft/wiki/ft_isdigit
@@ -36,3 +36,4 @@ This part is about some standard Libc functions.
 [ft_memchr]: https://github.com/gccunha015/42-libft/wiki/ft_memchr
 [ft_memcmp]: https://github.com/gccunha015/42-libft/wiki/ft_memcmp
 [ft_strnstr]: https://github.com/gccunha015/42-libft/wiki/ft_strnstr
+[ft_atoi]: https://github.com/gccunha015/42-libft/wiki/ft_atoi
