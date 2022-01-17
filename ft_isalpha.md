@@ -10,13 +10,11 @@ int	ft_isalpha(int c)
 
 static int	ft_isupper(int c)
 {
-	// checks if 'c' is uppercase
 	return (c >= 'A' && c <= 'Z');
 }
 
 static int	ft_islower(int c)
 {
-	// checks if 'c' is lowercase
 	return (c >= 'a' && c <= 'z');
 }
 ```
