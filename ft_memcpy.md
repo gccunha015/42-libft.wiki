@@ -19,7 +19,7 @@ void	*ft_memcpy(void *dst, const void *src, size_t len)
 	while (len--)
 		// copies the value of 'src' to 'dst'
 		*(p_dst++) = *(p_src++);
-	// returns the first address of 'dst'
+	// returns the first memory address of 'dst'
 	return (dst);
 }
 ```
