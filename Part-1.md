@@ -12,6 +12,7 @@ This part is about some standard Libc functions.
 | [ft_tolower] | [ft_strchr] ||
 || [ft_strrchr] ||
 || [ft_strncmp] ||
+|| [ft_memchr] ||
 
 [ft_isalpha]: https://github.com/gccunha015/42-libft/wiki/ft_isalpha
 [ft_isdigit]: https://github.com/gccunha015/42-libft/wiki/ft_isdigit
@@ -30,3 +31,4 @@ This part is about some standard Libc functions.
 [ft_strchr]: https://github.com/gccunha015/42-libft/wiki/ft_strchr
 [ft_strrchr]: https://github.com/gccunha015/42-libft/wiki/ft_strrchr
 [ft_strncmp]: https://github.com/gccunha015/42-libft/wiki/ft_strncmp
+[ft_memchr]: https://github.com/gccunha015/42-libft/wiki/ft_memchr
