@@ -15,7 +15,7 @@ void	*ft_memcpy(void *dst, const void *src, size_t len)
 		return (NULL);
 	p_dst = dst;
 	p_src = src;
-	// iterates 'src' and 'dst'
+	// iterates 'src' and 'dst' 'len' times
 	while (len--)
 		// copies the value of 'src' to 'dst'
 		*(p_dst++) = *(p_src++);
