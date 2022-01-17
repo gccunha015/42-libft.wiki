@@ -5,16 +5,12 @@ Copies up to `dstsize - 1` characters from `src` to `dst` null terminating `dst`
 ```c
 size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize)
 {
-	// length of 'src'
 	size_t	src_len;
 
-	// computes the length of 'src'
 	src_len = ft_strlen(src);
-	// checks if length of 'src' is smaller than 'dstsize'
 	if (src_len < dstsize)
 		// copies 'src' to 'dst' including the null terminating character
 		ft_memcpy(dst, src, src_len + 1);
-	// checks if 'dstsize' is not zero
 	else if (dstsize)
 	{
 		// copies 'dstsize - 1' bytes from 'src' to 'dst'
@@ -22,7 +18,6 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize)
 		// null terminates 'dst'
 		dst[dstsize - 1] = '\0';
 	}
-	// returns the length of 'src'
 	return (ft_strlen(src));
 }
 ```
