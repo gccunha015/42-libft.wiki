@@ -7,20 +7,16 @@ int	ft_isalpha(int c)
 {
 	return (ft_isupper(c) || ft_islower(c));
 }
-```
 
-Checks if `c` is uppercase
-```c
 static int	ft_isupper(int c)
 {
+	// checks if 'c' is uppercase
 	return (c >= 'A' && c <= 'Z');
 }
-```
 
-Checks if `c` is lowercase
-```c
 static int	ft_islower(int c)
 {
+	// checks if 'c' is lowercase
 	return (c >= 'a' && c <= 'z');
 }
 ```
