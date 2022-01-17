@@ -11,3 +11,4 @@ Functions:
 * [ft_strlen](https://github.com/gccunha015/42-libft/wiki/ft_strlen)
 * [ft_memset](https://github.com/gccunha015/42-libft/wiki/ft_memset)
 * [ft_bzero](https://github.com/gccunha015/42-libft/wiki/ft_bzero)
+* [ft_memcpy](https://github.com/gccunha015/42-libft/wiki/ft_memcpy)
