@@ -1,7 +1,7 @@
 ## Description
 Checks if `c` is an ASCII uppercase or lowercase alphabet letter or a decimal digit.
 
-## My implementation
+## Implementation
 ```c
 int	ft_isalnum(int c)
 {
