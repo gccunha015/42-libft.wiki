@@ -1,5 +1,5 @@
 ## Description
-Checks if the parameter `c` is an ASCII decimal digit.
+Checks if `c` is an ASCII decimal digit.
 
 ## Implementation
 ```c
