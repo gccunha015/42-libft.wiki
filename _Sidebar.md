@@ -5,4 +5,4 @@
 **Parts :**
 * **[Part 1 - Libc](https://github.com/gccunha015/libft/wiki/Part-1)**
 * **[Part 2 - Additional](https://github.com/gccunha015/libft/wiki/Part-2)**
-* **[Bonus - Lists](https://github.com/gccunha015/libft/wiki/Bonus)**
+* **[Bonus - Singly Linked Lists](https://github.com/gccunha015/libft/wiki/Bonus)**
