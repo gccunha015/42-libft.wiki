@@ -13,6 +13,7 @@ size_t	ft_strlen(const char *s)
 	// iterates 's' by incrementing 'len'
 	while (s[len])
 		len++;
+	// returns the calculated lenght of 's' until its first '\0' character
 	return (len);
 }
 ```
