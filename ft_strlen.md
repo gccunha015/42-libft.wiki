@@ -5,15 +5,11 @@ Computes the length of the null terminated string `s`.
 ```c
 size_t	ft_strlen(const char *s)
 {
-	// length of 's'
 	size_t	len;
 
-
 	len = 0;
-	// iterates 's' by incrementing 'len'
 	while (s[len])
 		len++;
-	// returns the calculated lenght of 's' until its first '\0' character
 	return (len);
 }
 ```
