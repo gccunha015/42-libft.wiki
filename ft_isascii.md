@@ -1,7 +1,7 @@
 ## Description
 Checks if `c` is an ASCII character.
 
-## My implementation
+## Implementation
 ```c
 int	ft_isascii(int c)
 {
