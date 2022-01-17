@@ -1,7 +1,7 @@
 ## Description
 Writes `len` bytes with the value `c` to `dest`.
 
-## My implementation
+## Implementation
 ```c
 void	*ft_memset(void *dest, int c, size_t len)
 {
