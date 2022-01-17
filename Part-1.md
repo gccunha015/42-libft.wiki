@@ -1,9 +1,8 @@
 # Libc
-
 This part is about some standard Libc functions.
 
-|  ctype.h  |  string.h  |  strings.h  |
-|  :-----:  |  :------:  |  :-------:  |
+| ctype.h | string.h | strings.h |
+| :-----: | :------: | :-------: |
 | [ft_isalpha] | [ft_strlen] | [ft_bzero] |
 | [ft_isdigit] | [ft_memset] ||
 | [ft_isalnum] | [ft_memcpy] ||
@@ -12,6 +11,7 @@ This part is about some standard Libc functions.
 | [ft_toupper] | [ft_strlcat] ||
 | [ft_tolower] | [ft_strchr] ||
 || [ft_strrchr] ||
+|| [ft_strncmp] ||
 
 [ft_isalpha]: https://github.com/gccunha015/42-libft/wiki/ft_isalpha
 [ft_isdigit]: https://github.com/gccunha015/42-libft/wiki/ft_isdigit
@@ -29,3 +29,4 @@ This part is about some standard Libc functions.
 [ft_tolower]: https://github.com/gccunha015/42-libft/wiki/ft_tolower
 [ft_strchr]: https://github.com/gccunha015/42-libft/wiki/ft_strchr
 [ft_strrchr]: https://github.com/gccunha015/42-libft/wiki/ft_strrchr
+[ft_strncmp]: https://github.com/gccunha015/42-libft/wiki/ft_strncmp
