@@ -9,4 +9,4 @@ This part is about some standard Libc functions.
 | [ft_isalnum](https://github.com/gccunha015/42-libft/wiki/ft_isalnum) | [ft_memcpy](https://github.com/gccunha015/42-libft/wiki/ft_memcpy) ||
 | [ft_isascii](https://github.com/gccunha015/42-libft/wiki/ft_isascii) | [ft_memmove](https://github.com/gccunha015/42-libft/wiki/ft_memmove) ||
 | [ft_isprint](https://github.com/gccunha015/42-libft/wiki/ft_isprint) | [ft_strlcpy](https://github.com/gccunha015/42-libft/wiki/ft_strlcpy) ||
-|| [ft_strlcat](https://github.com/gccunha015/42-libft/wiki/ft_strlcat) || 
+| [ft_toupper](https://github.com/gccunha015/42-libft/wiki/ft_toupper) | [ft_strlcat](https://github.com/gccunha015/42-libft/wiki/ft_strlcat) || 
