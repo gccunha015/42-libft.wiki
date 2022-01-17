@@ -9,3 +9,4 @@ Functions:
 * [ft_isascii](https://github.com/gccunha015/42-libft/wiki/ft_isascii)
 * [ft_isprint](https://github.com/gccunha015/42-libft/wiki/ft_isprint)
 * [ft_strlen](https://github.com/gccunha015/42-libft/wiki/ft_strlen)
+* [ft_memset](https://github.com/gccunha015/42-libft/wiki/ft_memset)
