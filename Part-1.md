@@ -7,3 +7,4 @@ Functions:
 * [ft_isdigit](https://github.com/gccunha015/42-libft/wiki/ft_isdigit)
 * [ft_isalnum](https://github.com/gccunha015/42-libft/wiki/ft_isalnum)
 * [ft_isascii](https://github.com/gccunha015/42-libft/wiki/ft_isascii)
+* [ft_isprint](https://github.com/gccunha015/42-libft/wiki/ft_isprint)
