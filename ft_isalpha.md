@@ -1,20 +1,7 @@
-## Definition
-```c
-int	ft_isalpha(int c)
-```
-
-## Parameters
-* `c` is the value to be tested
-
 ## Description
 Checks if the parameter `c` is an ASCII uppercase or lowercase alphabet letter.
 
-## Return values
-If the check is true, returns `1`.  
-Otherwise returns `0`.
-
-## My implementation
-Checks if `c` is uppercase or lowercase
+## Implementation
 ```c
 int	ft_isalpha(int c)
 {
