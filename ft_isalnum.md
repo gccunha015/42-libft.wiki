@@ -1,5 +1,5 @@
 ## Description
-Checks if the parameter `c` is an ASCII uppercase or lowercase alphabet letter or a decimal digit.
+Checks if the argument `c` is an ASCII uppercase or lowercase alphabet letter or a decimal digit.
 
 ## My implementation
 ```c
