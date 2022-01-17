@@ -13,3 +13,4 @@ Functions:
 * [ft_bzero](https://github.com/gccunha015/42-libft/wiki/ft_bzero)
 * [ft_memcpy](https://github.com/gccunha015/42-libft/wiki/ft_memcpy)
 * [ft_memmove](https://github.com/gccunha015/42-libft/wiki/ft_memmove)
+* [ft_strlcpy](https://github.com/gccunha015/42-libft/wiki/ft_strlcpy)
