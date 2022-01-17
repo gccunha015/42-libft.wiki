@@ -7,7 +7,7 @@ size_t	ft_strlen(const char *s)
 * `s` is the string to find the length of
 
 ## Description
-Computes the length of the string `s`.
+Computes the length of the null terminated string `s`.
 
 ## Return values
 Returns the length of the string `s`.
