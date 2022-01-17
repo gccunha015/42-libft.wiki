@@ -5,13 +5,15 @@ Writes `len` bytes with the value `c` to `dest`.
 ```c
 void	*ft_memset(void *dest, int c, size_t len)
 {
-        // auxiliary variable to iterate 'dest' without losing the initial address
+        // auxiliary pointer to 'dest'
 	unsigned char	*ptr;
 
 	ptr = dest;
 	// iterates 'dest' 'len' times
 	while (len--)
+		// sets the value of 'c' in 'dest'
 		*(ptr++) = (unsigned char) c;
+	// returns the first memory address of 'dest'
 	return (dest);
 }
 ```
