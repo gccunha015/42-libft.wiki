@@ -1,7 +1,7 @@
 ## Description
 Checks if `c` is an ASCII printable character.
 
-## My implementation
+## Implementation
 ```c
 int	ft_isprint(int c)
 {
