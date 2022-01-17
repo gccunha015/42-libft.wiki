@@ -5,11 +5,8 @@ Copies `len` bytes from `src` to `dst` avoiding overlapping problems.
 ```c
 void	*ft_memmove(void *dst, const void *src, size_t len)
 {
-	// auxiliary pointer to 'dst'
 	unsigned char		*p_dst;
-	// auxiliary pointer to 'src'
 	const unsigned char	*p_src;
-
 
 	p_dst = dst;
 	p_src = src;
@@ -22,7 +19,6 @@ void	*ft_memmove(void *dst, const void *src, size_t len)
 	else if (dst < src)
 		// copies the values of 'src' to 'dst' front to the back
 		ft_memcpy(dst, src, len);
-	// returns the original 'dst' memory location
 	return (dst);
 }
 ```
