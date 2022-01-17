@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/gccunha015/libft/wiki)
+* [Home](https://github.com/gccunha015/42-libft/wiki)
 
 **Parts :**
 * **[Part 1 - Libc](https://github.com/gccunha015/42-libft/wiki/Part-1)**
