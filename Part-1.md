@@ -5,3 +5,4 @@ This part is about some standard Libc functions.
 Functions:
 * [ft_isalpha](https://github.com/gccunha015/42-libft/wiki/ft_isalpha)
 * [ft_isdigit](https://github.com/gccunha015/42-libft/wiki/ft_isdigit)
+* [ft_isalnum](https://github.com/gccunha015/42-libft/wiki/ft_isalnum)
