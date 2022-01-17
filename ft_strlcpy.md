@@ -9,13 +9,13 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize)
 
 	src_len = ft_strlen(src);
 	if (src_len < dstsize)
-		// Copies 'src' to 'dst' including the null terminating character
+		// Copies `src` to `dst` including the null terminating character
 		ft_memcpy(dst, src, src_len + 1);
 	else if (dstsize)
 	{
-		// Copies 'dstsize - 1' bytes from 'src' to 'dst'
+		// Copies `dstsize - 1` bytes from `src' to `dst`
 		ft_memcpy(dst, src, dstsize - 1);
-		// Null terminates 'dst'
+		// Null terminates `dst`
 		dst[dstsize - 1] = '\0';
 	}
 	return (ft_strlen(src));
