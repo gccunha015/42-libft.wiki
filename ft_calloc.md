@@ -18,5 +18,5 @@ void	*ft_calloc(size_t number, size_t size)
 ```
 
 ## References
-* [jemalloc manual page](https://www.freebsd.org/cgi/man.cgi?query=calloc&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [calloc and malloc manual page](https://www.freebsd.org/cgi/man.cgi?query=calloc&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 * [ft_bzero](https://github.com/gccunha015/42-libft/wiki/ft_bzero)
