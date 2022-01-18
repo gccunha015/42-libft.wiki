@@ -18,3 +18,6 @@ The functions are grouped by functionality:
 [ft_strmapi]: https://github.com/gccunha015/42-libft/wiki/ft_strmapi
 [ft_striteri]: https://github.com/gccunha015/42-libft/wiki/ft_striteri
 [ft_putchar_fd]: https://github.com/gccunha015/42-libft/wiki/ft_putchar_fd
+[ft_putstr_fd]: https://github.com/gccunha015/42-libft/wiki/ft_putstr_fd
+[ft_putendl_fd]: https://github.com/gccunha015/42-libft/wiki/ft_putendl_fd
+[ft_putnbr_fd]: https://github.com/gccunha015/42-libft/wiki/ft_putnbr_fd
