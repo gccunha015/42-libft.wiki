@@ -1,5 +1,5 @@
 ## Description
-Sends the character `c` to the file descriptor `fd`.
+Writes the character `c` to the file descriptor `fd`.
 
 ## Implementation
 ```c
