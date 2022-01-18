@@ -1,6 +1,8 @@
 # Libc
 This part is about some standard Libc functions.
 
+The functions are grouped by the header file which the original function is present:
+
 | ctype.h | string.h | strings.h | stdlib.h |
 | :-----: | :------: | :-------: | :------: |
 | [ft_isalpha] | [ft_strlen] | [ft_bzero] | [ft_atoi] |
