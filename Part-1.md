@@ -15,6 +15,7 @@ This part is about some standard Libc functions.
 || [ft_memchr] |||
 || [ft_memcmp] |||
 || [ft_strnstr] |||
+|| [ft_strdup] |||
 
 [ft_isalpha]: https://github.com/gccunha015/42-libft/wiki/ft_isalpha
 [ft_isdigit]: https://github.com/gccunha015/42-libft/wiki/ft_isdigit
@@ -38,3 +39,4 @@ This part is about some standard Libc functions.
 [ft_strnstr]: https://github.com/gccunha015/42-libft/wiki/ft_strnstr
 [ft_atoi]: https://github.com/gccunha015/42-libft/wiki/ft_atoi
 [ft_calloc]: https://github.com/gccunha015/42-libft/wiki/ft_calloc
+[ft_strdup]: https://github.com/gccunha015/42-libft/wiki/ft_strdup
