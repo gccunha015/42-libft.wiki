@@ -4,7 +4,7 @@ This part is about some standard Libc functions.
 | ctype.h | string.h | strings.h | stdlib.h |
 | :-----: | :------: | :-------: | :------: |
 | [ft_isalpha] | [ft_strlen] | [ft_bzero] | [ft_atoi] |
-| [ft_isdigit] | [ft_memset] |||
+| [ft_isdigit] | [ft_memset] || [ft_calloc] |
 | [ft_isalnum] | [ft_memcpy] |||
 | [ft_isascii] | [ft_memmove] |||
 | [ft_isprint] | [ft_strlcpy] |||
@@ -37,3 +37,4 @@ This part is about some standard Libc functions.
 [ft_memcmp]: https://github.com/gccunha015/42-libft/wiki/ft_memcmp
 [ft_strnstr]: https://github.com/gccunha015/42-libft/wiki/ft_strnstr
 [ft_atoi]: https://github.com/gccunha015/42-libft/wiki/ft_atoi
+[ft_calloc]: https://github.com/gccunha015/42-libft/wiki/ft_calloc
