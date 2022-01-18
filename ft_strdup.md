@@ -1,5 +1,5 @@
 ## Description
-Allocates memory for a copy of `str` and copies it.
+Creates a duplicate of `str`.
 
 ## Implementation
 ```c
