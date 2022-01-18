@@ -1,6 +1,5 @@
 ## Description
-Allocates space for `number` objects, each with `size` bytes.
-After allocation, initializes each object to a zero byte.
+Allocates space for `number` objects, each with `size` bytes. After allocation, initializes each object to a zero byte.
 
 ## Implementation
 ```c
