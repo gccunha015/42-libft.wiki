@@ -1,1 +1,1 @@
-[NEXT][https://github.com/gccunha015/42-libft/wiki/ft_lstnew]
+[NEXT](https://github.com/gccunha015/42-libft/wiki/ft_lstnew)
