@@ -10,6 +10,6 @@ int	ft_isalnum(int c)
 ```
 
 ## References
-* [isalnum manual page](https://www.freebsd.org/cgi/man.cgi?query=isalnum&apropos=0&sektion=0&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [isalnum](https://www.freebsd.org/cgi/man.cgi?query=isalnum&apropos=0&sektion=0&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 * [ft_isalpha](https://github.com/gccunha015/42-libft/wiki/ft_isalpha)
 * [ft_isdigit](https://github.com/gccunha015/42-libft/wiki/ft_isdigit)
