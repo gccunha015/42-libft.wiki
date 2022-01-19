@@ -23,6 +23,6 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize)
 ```
 
 ## References
-* [strlcpy manual page](https://www.freebsd.org/cgi/man.cgi?query=strlcpy&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [strlcpy](https://www.freebsd.org/cgi/man.cgi?query=strlcpy&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 * [ft_strlen](https://github.com/gccunha015/42-libft/wiki/ft_strlen)
 * [ft_memcpy](https://github.com/gccunha015/42-libft/wiki/ft_memcpy)
