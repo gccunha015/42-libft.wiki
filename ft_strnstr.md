@@ -24,5 +24,5 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 ```
 
 ## References
-* [strnstr manual page](https://www.freebsd.org/cgi/man.cgi?query=strnstr&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [strnstr](https://www.freebsd.org/cgi/man.cgi?query=strnstr&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 * [ft_strncmp](https://github.com/gccunha015/42-libft/wiki/ft_strncmp)
