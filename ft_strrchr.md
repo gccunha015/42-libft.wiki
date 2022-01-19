@@ -18,5 +18,5 @@ char	*ft_strrchr(const char *s, int c)
 ```
 
 ## References
-* [strrchr manual page](https://www.freebsd.org/cgi/man.cgi?query=strrchr&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [strrchr](https://www.freebsd.org/cgi/man.cgi?query=strrchr&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 * [ft_strlen](https://github.com/gccunha015/42-libft/wiki/ft_strlen)
