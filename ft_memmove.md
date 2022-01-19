@@ -24,5 +24,5 @@ void	*ft_memmove(void *dst, const void *src, size_t len)
 ```
 
 ## References
-* [memmove manual page](https://www.freebsd.org/cgi/man.cgi?query=memmove&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [memmove](https://www.freebsd.org/cgi/man.cgi?query=memmove&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 * [ft_memcpy](https://github.com/gccunha015/42-libft/wiki/ft_memcpy)
