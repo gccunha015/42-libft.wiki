@@ -20,4 +20,4 @@ static int	ft_islower(int c)
 ```
 
 ## References
-* [isalpha manual page](https://www.freebsd.org/cgi/man.cgi?query=isalpha&apropos=0&sektion=0&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [isalpha](https://www.freebsd.org/cgi/man.cgi?query=isalpha&apropos=0&sektion=0&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
