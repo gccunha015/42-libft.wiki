@@ -15,4 +15,4 @@ size_t	ft_strlen(const char *s)
 ```
 
 ## References
-* [strlen manual page](https://www.freebsd.org/cgi/man.cgi?query=strlen&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [strlen](https://www.freebsd.org/cgi/man.cgi?query=strlen&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
