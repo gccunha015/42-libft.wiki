@@ -16,4 +16,4 @@ void	*ft_memchr(const void *b, int c, size_t len)
 ```
 
 ## References
-* [memchr manual page](https://www.freebsd.org/cgi/man.cgi?query=memchr&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [memchr](https://www.freebsd.org/cgi/man.cgi?query=memchr&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
