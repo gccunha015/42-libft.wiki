@@ -22,5 +22,5 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 ```
 
 ## References
-* [malloc manual page](https://www.freebsd.org/cgi/man.cgi?query=malloc&apropos=0&sektion=0&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [malloc](https://www.freebsd.org/cgi/man.cgi?query=malloc&apropos=0&sektion=0&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 * [ft_strlen](https://github.com/gccunha015/42-libft/wiki/ft_strlen)
