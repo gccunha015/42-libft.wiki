@@ -82,6 +82,6 @@ static void	free_memory(char **split, size_t word_count)
 ```
 
 ## References
-* [malloc and free manual page](https://www.freebsd.org/cgi/man.cgi?query=malloc&apropos=0&sektion=0&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [malloc and free](https://www.freebsd.org/cgi/man.cgi?query=malloc&apropos=0&sektion=0&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 * [ft_strtrim](https://github.com/gccunha015/42-libft/wiki/ft_strtrim)
 * [ft_substr](https://github.com/gccunha015/42-libft/wiki/ft_substr)
