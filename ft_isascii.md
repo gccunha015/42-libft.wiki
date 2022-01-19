@@ -10,5 +10,5 @@ int	ft_isascii(int c)
 ```
 
 ## References
-* [isascii manual page](https://www.freebsd.org/cgi/man.cgi?query=isascii&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [isascii](https://www.freebsd.org/cgi/man.cgi?query=isascii&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 * [ascii table](https://www.asciitable.com/)
