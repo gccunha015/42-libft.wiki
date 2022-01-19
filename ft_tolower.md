@@ -17,4 +17,4 @@ static int	ft_isupper(int c)
 ```
 
 ## References
-* [tolower manual page](https://www.freebsd.org/cgi/man.cgi?query=tolower&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [tolower](https://www.freebsd.org/cgi/man.cgi?query=tolower&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
