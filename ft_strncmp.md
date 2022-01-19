@@ -24,4 +24,4 @@ int	ft_strncmp(const char *s1, const char *s2, size_t len)
 ```
 
 ## References
-* [strncmp manual page](https://www.freebsd.org/cgi/man.cgi?query=strncmp&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [strncmp](https://www.freebsd.org/cgi/man.cgi?query=strncmp&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
