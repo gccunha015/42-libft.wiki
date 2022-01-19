@@ -15,4 +15,4 @@ void	*ft_memset(void *dest, int c, size_t len)
 ```
 
 ## References
-* [memset manual page](https://www.freebsd.org/cgi/man.cgi?query=memset&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [memset](https://www.freebsd.org/cgi/man.cgi?query=memset&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
