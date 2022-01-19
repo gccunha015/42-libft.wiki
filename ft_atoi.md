@@ -48,6 +48,6 @@ static int	ft_isspace(int c)
 ```
 
 ## References
-* [atoi manual page](https://www.freebsd.org/cgi/man.cgi?query=atoi&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [atoi](https://www.freebsd.org/cgi/man.cgi?query=atoi&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 * [INT_MIN and INT_MAX](https://github.com/gccunha015/42-libft/wiki/constants)
 * [ft_isdigit](https://github.com/gccunha015/42-libft/wiki/ft_isdigit)
