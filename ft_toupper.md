@@ -17,4 +17,4 @@ static int	ft_islower(int c)
 ```
 
 ## References
-* [toupper manual page](https://www.freebsd.org/cgi/man.cgi?query=toupper&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [toupper](https://www.freebsd.org/cgi/man.cgi?query=toupper&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
