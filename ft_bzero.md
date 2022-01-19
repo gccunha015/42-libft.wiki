@@ -10,5 +10,5 @@ void	ft_bzero(void *b, size_t len)
 ```
 
 ## References
-* [bzero manual page](https://www.freebsd.org/cgi/man.cgi?query=bzero&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [bzero](https://www.freebsd.org/cgi/man.cgi?query=bzero&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
 * [ft_memset](https://github.com/gccunha015/42-libft/wiki/ft_memset)
