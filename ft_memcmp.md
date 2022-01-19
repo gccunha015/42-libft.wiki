@@ -25,4 +25,4 @@ int	ft_memcmp(const void *b1, const void *b2, size_t len)
 ```
 
 ## References
-* [memcmp manual page](https://www.freebsd.org/cgi/man.cgi?query=memcmp&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [memcmp](https://www.freebsd.org/cgi/man.cgi?query=memcmp&apropos=0&sektion=3&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
