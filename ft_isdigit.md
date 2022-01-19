@@ -10,4 +10,4 @@ int	ft_isdigit(int c)
 ```
 
 ## References
-* [isdigit manual page](https://www.freebsd.org/cgi/man.cgi?query=isdigit&apropos=0&sektion=0&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
+* [isdigit](https://www.freebsd.org/cgi/man.cgi?query=isdigit&apropos=0&sektion=0&manpath=FreeBSD+13.0-RELEASE+and+Ports&arch=default&format=html)
